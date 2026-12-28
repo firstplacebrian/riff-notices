@@ -44,6 +44,10 @@ Tools that act as a running T3 thread (`delegate_task`, `create_threads`, `reque
 
 ## Host scripts (`t3 thread`)
 
+For a shared note that should **not** start a run, see the optional
+[Riff Notices skill](../../skills/riff-notices/SKILL.md). It uses a project listing
+and a separate local inbox. Threads check it during work; delivery is not pushed.
+
 On the server machine itself, drive threads directly without OAuth:
 
 ```sh
